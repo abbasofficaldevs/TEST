@@ -13,7 +13,7 @@
 ![Status](https://img.shields.io/badge/API-Online%20%E2%9C%85-00C853?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-FF6F00?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-v1.0-0072FF?style=for-the-badge)
-![Dev](https://img.shields.io/badge/Dev-%40bizft-00c6ff?style=for-the-badge)
+![Dev](https://img.shields.io/badge/Dev-%40abkidz-00c6ff?style=for-the-badge)
 
 <br>
 
